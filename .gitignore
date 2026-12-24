@@ -1,0 +1,8 @@
+private/
+dist/
+__pycache__/
+*.pyc
+RowCheck Backups/
+*_清洗日志.csv
+*_已清洗.*
+*_清洗报告.html
