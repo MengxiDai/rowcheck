@@ -1,0 +1,17 @@
+Transaction ID,Transaction Date,Customer ID,Customer Name,Amount,Payment Method,Email
+TX-1001,2026-05-01,C-018,Avery Chen,865.00,Bank transfer,avery@example.com
+TX-1002,2026/5/02,C-021,Frankie Lee,328.50,Credit card,frankie@example.com
+TX-1003,2026-05-03,C-032,Charlie Yu,"1,240.00",Bank transfer,charlie@example.com
+TX-1004,2026-05-03,C-018,Averi Chen,510.00,Credit card,avery@example.com
+TX-1005,2026-05-04,C-045,Sam Wong ,96.80,Wallet,sam@EXAMPLE.COM
+TX-1006,2026.05.05,C-056,Morgan Liu,72.50,Bank transfer,morgan@example.com
+TX-1007,2026-05-06,C-061,Taylor Park,256.00,Credit card,taylor@example.com
+TX-1007,2026-05-06,C-061,Taylor Park,256.00,Credit card,taylor@example.com
+TX-1008,2026-05-06,C-018,Avery Chen,688.00,Wallet,avery@example.com
+TX-1009,2026-05-07,C-071,Riley Liu,"2,100.00",Bank transfer,riley@example.com
+TX-1010,2026-05-08,C-021,Frankie Lee,35.00, Credit card,frankie@example.com
+TX-1011,2026-05-08,C-032,Charlie Yu,45.00,Bank transfer,charlie@Example.com
+TX-1012,May 9 2026,C-084,Robin Gao,150.00,Wallet,robin@example.com
+TX-1013,2026-05-09,C-090,Jamie Lin,270.00,Credit card,jamie@example.com
+TX-1014,2026-05-10,C-045,Sam Wong,420.00,Bank transfer,sam@example.com
+TX-1015,2026-05-10,C-018,Avery Chen,150.00,Credit card,avery@example.com

@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data:; img-src data:"><title>RowCheck · 数据清洗工作台</title>
+<style>/*STYLE*/</style></head><body>
+<header><div class="wrap nav"><div class="brand"><svg width="34" height="34" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#0b907b"/><path d="M7 10H23M7 16H15M7 22H11" stroke="white" stroke-width="2.6"/><path d="m15 21 4 4 9-12" fill="none" stroke="#c1f67b" stroke-width="3.2"/></svg>RowCheck</div><span class="slash">/</span><b class="subtitle">数据清洗工作台</b><div class="grow"></div><span class="local" id="local"></span><button id="help" class="quiet"></button><button id="settings"></button><button class="primary" id="open"></button></div></header>
+<main class="wrap" id="app"></main><input type="file" accept=".csv,.tsv,.xlsx" hidden id="upload">
+<dialog id="modal"></dialog><div id="toast" role="status"></div><div id="drop">松开以分析本地文件</div>
+<audio id="sound" preload="auto" src="data:audio/wav;base64,AUDIOHERE"></audio>
+<script>/*FFLATE*/</script><script>/*DATA*/
+/*APP*/</script></body></html>

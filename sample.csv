@@ -1,0 +1,17 @@
+交易编号,交易日期,客户编号,客户姓名,交易金额,收款方式,联系邮箱
+TX-1001,2026-05-01,C-018,林晓雨,865.00,银行转账,xiaoyu@example.com
+TX-1002,2026/5/02,C-021,许嘉宁,328.50,信用卡,jianing@example.com
+TX-1003,2026-05-03,C-032,周子涵,"1,240.00",银行转账,zihan@example.com
+TX-1004,2026-05-03,C-018,林小雨,510.00,信用卡,xiaoyu@example.com
+TX-1005,2026-05-04,C-045,沈亦辰 ,96.80,电子钱包,yichen@EXAMPLE.COM
+TX-1006,2026.05.05,C-056,陈安,72.50,银行转账,chenan@example.com
+TX-1007,2026-05-06,C-061,苏明哲,256.00,信用卡,mingzhe@example.com
+TX-1007,2026-05-06,C-061,苏明哲,256.00,信用卡,mingzhe@example.com
+TX-1008,2026-05-06,C-018,林晓雨,688.00,电子钱包,xiaoyu@example.com
+TX-1009,2026-05-07,C-071,宋一帆,"2,100.00",银行转账,yifan@example.com
+TX-1010,2026-05-08,C-021,许嘉宁,35.00, 信用卡,jianing@example.com
+TX-1011,2026-05-08,C-032,周子涵,45.00,银行转账,zihan@Example.com
+TX-1012,2026年5月9日,C-084,张欣,150.00,电子钱包,xin@example.com
+TX-1013,2026-05-09,C-090,陆遥,270.00,信用卡,luyao@example.com
+TX-1014,2026-05-10,C-045,沈亦辰,420.00,银行转账,yichen@example.com
+TX-1015,2026-05-10,C-018,林晓雨,150.00,信用卡,xiaoyu@example.com
